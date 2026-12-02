@@ -38,3 +38,6 @@ finally:
 print(a1.get_balance())
 
 a1.display()
+
+# question 1 to 7 have same pattern and topic just a different question
+# question 8 to 10 have multiple topic possibilities
